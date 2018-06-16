@@ -29,7 +29,7 @@ Typically, you need to do following steps:
 - `feature/<feature-name>`: feature branch
 - `fix/<fix-name>`: create a fix branch if it's a non-trivial fix.
 
-Periodically clean up unused or out-of-date branches.
+Periodically clean up unused or out-of-date feature and fix branches.
 
 ### Commit message
 
@@ -39,4 +39,9 @@ Periodically clean up unused or out-of-date branches.
 
 ### Issue tracker
 
-- Once the issue is solved, close it issue with a comment which includes the commit id.
+- Once the issue is solved, close it with a comment which includes the commit id.
+- Open an issue if it's a new feature to add.
+
+# Misc
+
+- Use `.gitignore`, do not upload OS / IDE generated files like `.DS_Store`, do not use `git add .`, make sure the files that you upload are your "real work".
