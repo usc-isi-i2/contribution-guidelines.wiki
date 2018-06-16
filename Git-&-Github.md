@@ -39,8 +39,8 @@ Periodically clean up unused or out-of-date feature and fix branches.
 
 - It would be better to start with `add`, `update`, `fix` in commit message.
 - Please use meaningful commit message instead of `update1`, `important fix`, etc.
-- Include the issue id in commit message if it's something related to an issue.
-- We don't have strict restriction about what should be in a commit, but if changes of the files are for one particular feature of fix, then they should be in one commit; If they are not, split them into different commits.
+- Include issue id in commit message if it's something related to an issue.
+- We don't have strict restriction about what should be in a commit, but if changes of the files are for one particular feature or fix, then they should be in one commit; otherwise, split them into different commits.
 
 ### Issue tracker
 
@@ -49,5 +49,5 @@ Periodically clean up unused or out-of-date feature and fix branches.
 
 # Misc
 
-- Use `.gitignore`, do not upload OS / IDE generated files like `.DS_Store` or `*.pyc`, do not use `git add .` or you know what you are doing, make sure the files that you added and committed are your "real work".
-- Don't practice git usage in official repositories or in your fork (unless you know how to clean up the commit history), create a new one to try.
+- Use `.gitignore`, do not upload OS / IDE generated files like `.DS_Store` or `*.pyc`, do not use `git add .` unless you know what you are doing, make sure the files that you added and committed are your "real work".
+- Don't practice git usage in official repositories or in your fork (unless you know how to clean up the commit history), create a new one to test.
