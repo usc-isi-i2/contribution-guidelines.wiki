@@ -4,6 +4,10 @@ Please refer to [official git documentation](https://git-scm.com/doc).
 
 For Git LFS, documentation is [here](https://git-lfs.github.com/).
 
+# More resources
+- An awesome step-by-step [tutorial](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud) by Atlassian
+- [A git visual reference](http://marklodato.github.io/visual-git-guide/index-en.html)
+
 # Git workflow
 
 ## Pull request
@@ -14,7 +18,7 @@ Typically, you need to do following steps:
 
 1. Fork official repository, e.g., fork `usc-isi-i2/etk` to `GreatYYX/etk`.
 2. Clone the forked repository to your machine. 
-3. Set up upstream. Now the URL `origin` is pointing to your remote fork, you need to set up another URL which can be called `upstream` and it points to, in this case, `usc-isi-i2/etk`.
+3. Set up upstream. Now the URL `origin` is pointing to your remote fork, you need to set up another URL which can be called `upstream` and it points to, in this case, `usc-isi-i2/etk`: `git remote add upstream https://github.com/usc-isi-i2/etk.git`.
 4. Switch it the branch you need to work on, make changes, commit them, push into your remote repository.
 5. Synchronize your branch to remote branch if you want to and **you should also do it before raising pull request**. What you need to do is `git fetch upstream`, then `git merge upstream/<branch-name>`. Resolve the conflicts if there are some, then push this synchronized commit to your remote repository.
 6. Then raise a pull request from your remote repository to official's. After it, wait reviewers' further operation.
