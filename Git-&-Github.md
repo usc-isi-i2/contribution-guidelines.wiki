@@ -23,6 +23,7 @@ Typically, you need to do following steps:
 5. Synchronize your branch to remote branch if you want to and **you should also do it before raising pull request**. What you need to do is `git fetch upstream`, then `git merge upstream/<branch-name>`. Resolve the conflicts if there are some, then push this synchronized commit to your remote repository.
 6. Then raise a pull request from your remote repository to official's. After it, wait reviewers' further operation.
 7. One thing to notice is that, if your pull request is not merged / closed and you have some new commits, just push them to your remote, you don't need to raise another one.
+8. Understanding how [rebase](https://github.com/servo/servo/wiki/Beginner's-guide-to-rebasing-and-squashing) works makes your commit history more clear.
 
 ## Conventions
 
